@@ -1,6 +1,6 @@
 # ICPC Training
 
-Catálogo de problemas de entrenamiento para Yordan, Alejandro y Derek, organizado por persona y tema. Los ejercicios vienen de DMOJ, Codeforces y MatComGrader.
+Catálogo de problemas de entrenamiento para el equipo Los Guayaberos, organizado por persona y tema. Los ejercicios vienen de DMOJ, Codeforces y MatComGrader.
 
 ## Estructura
 
